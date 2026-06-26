@@ -1,0 +1,191 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "admin@123"
+    },
+    {
+      "name": "Sreeja",
+      "email": "sreeja@gmail.com",
+      "password": "Sreeja@123",
+      "id": "dLChLPjutlI"
+    }
+  ],
+  "colleges": [
+    {
+      "id": "1",
+      "name": "IIT Hyderabad",
+      "location": "Hyderabad",
+      "ranking": 8,
+      "fees": 240000,
+      "image": "https://images.unsplash.com/photo-1562774053-701939374585",
+      "description": "One of India's top engineering institutes.",
+      "courses": [
+        "CSE",
+        "AI",
+        "ECE"
+      ],
+      "established": 2008,
+      "type": "Government",
+      "naacGrade": "A++",
+      "placementRate": "95%",
+      "highestPackage": "₹65 LPA",
+      "averagePackage": "₹18 LPA",
+      "naac": "A++",
+      "students": 600,
+      "placements": 98,
+      "hostel": "yes",
+      "website": "https://www.iith.ac.in/",
+      "nirfRanking": null
+    },
+    {
+      "id": "2",
+      "name": "BITS Hyderabad",
+      "location": "Hyderabad",
+      "ranking": 15,
+      "fees": 550000,
+      "image": "https://images.unsplash.com/photo-1607237138185-eedd9c632b0b",
+      "description": "Private institute with excellent academics.",
+      "courses": [
+        "CSE",
+        "Mechanical",
+        "ECE"
+      ],
+      "established": 2008,
+      "type": "Private",
+      "naacGrade": "A",
+      "placementRate": "93%",
+      "highestPackage": "₹60 LPA",
+      "averagePackage": "₹17 LPA"
+    },
+    {
+      "id": "3",
+      "name": "IIIT Hyderabad",
+      "location": "Hyderabad",
+      "ranking": 12,
+      "fees": 450000,
+      "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f",
+      "description": "Renowned institute for Computer Science and AI research.",
+      "courses": [
+        "CSE",
+        "AI",
+        "Data Science"
+      ],
+      "established": 1998,
+      "type": "Deemed University",
+      "naacGrade": "A++",
+      "placementRate": "98%",
+      "highestPackage": "₹74 LPA",
+      "averagePackage": "₹22 LPA"
+    },
+    {
+      "id": "4",
+      "name": "VIT Vellore",
+      "location": "Vellore",
+      "ranking": 19,
+      "fees": 200000,
+      "image": "https://images.unsplash.com/photo-1592280771190-3e2e4d571952",
+      "description": "Popular private university with diverse programs.",
+      "courses": [
+        "CSE",
+        "IT",
+        "Mechanical"
+      ],
+      "established": 1984,
+      "type": "Private",
+      "naacGrade": "A++",
+      "placementRate": "91%",
+      "highestPackage": "₹88 LPA",
+      "averagePackage": "₹9 LPA"
+    },
+    {
+      "id": "5",
+      "name": "JNTU Hyderabad",
+      "location": "Hyderabad",
+      "ranking": 45,
+      "fees": 60000,
+      "image": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a",
+      "description": "Leading state university for engineering education.",
+      "courses": [
+        "CSE",
+        "ECE",
+        "EEE"
+      ],
+      "established": 1972,
+      "type": "Government",
+      "naacGrade": "A+",
+      "placementRate": "85%",
+      "highestPackage": "₹28 LPA",
+      "averagePackage": "₹6 LPA"
+    },
+    {
+      "id": "6",
+      "name": "Osmania University",
+      "location": "Hyderabad",
+      "ranking": 60,
+      "fees": 50000,
+      "image": "https://images.unsplash.com/photo-1564981797816-1043664bf78d",
+      "description": "One of the oldest and most prestigious universities in India.",
+      "courses": [
+        "CSE",
+        "Civil",
+        "Mechanical"
+      ],
+      "established": 1918,
+      "type": "Government",
+      "naacGrade": "A+",
+      "placementRate": "80%",
+      "highestPackage": "₹22 LPA",
+      "averagePackage": "₹5 LPA"
+    },
+    {
+      "id": "7",
+      "name": "NIT Trichy",
+      "location": "Tiruchirappalli",
+      "ranking": 9,
+      "fees": 175000,
+      "image": "https://images.unsplash.com/photo-1523580494863-6f3031224c94",
+      "description": "Top-ranked NIT with excellent academic reputation.",
+      "courses": [
+        "CSE",
+        "ECE",
+        "Chemical"
+      ],
+      "established": 1964,
+      "type": "Government",
+      "naacGrade": "A++",
+      "placementRate": "96%",
+      "highestPackage": "₹52 LPA",
+      "averagePackage": "₹14 LPA"
+    },
+    {
+      "id": "OcwgCdnx9vs",
+      "name": "Malla Reddy University",
+      "location": "Hyderabad",
+      "ranking": 12,
+      "fees": 80000,
+      "image": "https://ik.imagekit.io/mhcockpit1/Colleges/MRU.webp",
+      "description": "Malla Reddy University is one of the best engineering colleges in Hyderabad.",
+      "courses": [
+        "CSE",
+        "AI",
+        "ECE",
+        "CYBERSECURITY"
+      ],
+      "established": 2020,
+      "type": "Private",
+      "naacGrade": "A+",
+      "placementRate": "92%",
+      "highestPackage": "₹32 LPA",
+      "averagePackage": "₹6 LPA",
+      "website": "https://www.mallareddyuniversity.ac.in/",
+      "hostel": "yes",
+      "naac": "A++",
+      "students": 600,
+      "placements": 98,
+      "nirfRanking": 9
+    }
+  ]
+}
